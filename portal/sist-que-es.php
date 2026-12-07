@@ -50,12 +50,11 @@
 									</div>
 								</div>
 								
-								<p>El sistema de diseño del Estado es un conjunto de herramientas para el diseño y construcción de interfaces digitales, que tienen como finalidad construir servicios digitales consistentes, con foco en la ciudadanía, accesibles y optimizados para dispositivos móviles.</p>
-
+								<p>El Sistema de Diseño del Estado es un conjunto de herramientas y estándares para el diseño y construcción de interfaces digitales, incluyendo su generación mediante inteligencia artificial, que tiene como finalidad construir servicios digitales consistentes, con foco en la ciudadanía, accesibles y optimizados para dispositivos móviles.</p>
 
 								<p>Es una estrategia transversal que promueve la calidad, coherencia y eficiencia en el diseño de servicios y productos digitales. Está pensado como un ecosistema vivo que articula herramientas, estándares y acompañamiento para fortalecer las capacidades de diseño centrado en las personas en los proyectos públicos.</p>
 
-                <p>Además, incorpora nuevas formas de trabajo vinculadas al desarrollo asistido por inteligencia artificial, para facilitar que estas tecnologías puedan utilizar los criterios y recursos del Sistema de Diseño como referencia.</p>
+                <p>En un contexto de creciente incorporación de la inteligencia artificial en los procesos de diseño y desarrollo de productos digitales, el Sistema de Diseño constituye una base fundamental para orientar a estas tecnologías en la generación de interfaces y código, facilitando su alineación con los estándares, componentes y buenas prácticas definidos para los servicios digitales del Estado uruguayo.</p>
 								
                 <h3>Objetivos y alcance:</h3>
                 
@@ -64,6 +63,7 @@
 								<p>Contar con un sistema de diseño permite que los servicios digitales sean más fáciles de entender y usar, independientemente del organismo que los provea. Favorece también la inclusión, al aplicar criterios comunes que contemplan las necesidades de distintos perfiles de usuarios.</p>
 
 								<p>Favorece al fortalecimiento de la confianza de la ciudadanía en los servicios digitales del Estado, la calidad de la atención y contribuye a una relación más simple, transparente y eficiente entre las personas y la administración pública.</p>
+                <p>Asimismo, busca facilitar la incorporación de la inteligencia artificial en los procesos de diseño y desarrollo de productos digitales del Estado, proporcionando un marco común de referencia que oriente la generación de soluciones alineadas con los estándares y buenas prácticas definidos.</p>
 
 								<h3>El sistema de diseño incluye:</h3>
 								

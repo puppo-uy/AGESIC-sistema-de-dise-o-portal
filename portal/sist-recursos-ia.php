@@ -1,5 +1,5 @@
 ﻿<?php
-  $title = 'Herramientas para desarrollo con IA';
+  $title = 'Recursos para desarrollo con IA';
 ?>
 <?php include "inc/head.php"; ?>
 
@@ -12,7 +12,7 @@
       <ul>
         <li><a href="sist-que-es.php">Inicio</a></li>
         <li>Recursos</li>
-        <li>Herramientas para desarrollo con IA</li>
+        <li>Recursos para desarrollo con IA</li>
       </ul>
     </div>
   </div>
@@ -39,7 +39,7 @@
               <div class="Page-document">
 
                 <span class="Page-subtitle">Recursos</span>
-                <h2 class="Page-title">Herramientas para desarrollo con IA</h2>
+                <h2 class="Page-title">Recurso para desarrollo con IA</h2>
                 
                 <div class="Page-info">
                   <div class="Bar">
@@ -50,7 +50,7 @@
                 </div>
                 
                 <p class="Page-description">Existen distintas herramientas de inteligencia artificial generativa que pueden utilizarse como apoyo para crear prototipos, interfaces y código a partir de instrucciones en lenguaje natural. El Sistema de Diseño del Estado Uruguayo pone a disposición orientaciones específicas para que las personas que utilicen estas herramientas puedan incorporar sus estilos, componentes y criterios desde el inicio de un desarrollo.</p>
-                <p>La idea es que, al trabajar con inteligencia artificial, el Sistema de Diseño funcione como referencia para la generación de soluciones basadas en criterios de diseño, componentes y patrones previamente definidos y validados.</p>
+                <p>El Sistema de Diseño proporciona una base de referencia para orientar la generación de interfaces y código mediante inteligencia artificial, a partir de estándares, componentes y patrones previamente definidos y validados, favoreciendo la consistencia, accesibilidad y calidad de los productos digitales del Estado.</p>
 
                 <h3>Aceleración con IA en el Sistema de Diseño</h3>
                 <p>Las herramientas de desarrollo asistidas por inteligencia artificial (asistentes de código, modelos de lenguaje y entornos integrados) permiten agilizar la construcción de prototipos, la generación de marcado HTML accesible y la integración de componentes del Estado.</p>

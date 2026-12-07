@@ -79,20 +79,18 @@
                   que los productos incorporen criterios comunes. También les permite
                   contar con una referencia compartida al momento de contratar,
                   supervisar o evolucionar soluciones digitales.</li>
+
                     <li><strong>Proveedores con diferentes especialidades</strong> para trabajar desde el inicio con criterio y referencias compartidas, independientemente de su
                   disciplina. Este Sistema de Diseño les permite alinear su trabajo con los
                   estándares definidos, reducir decisiones y facilitar la coordinación y
                   validación con los equipos de la organización.</li>
+
+                   <li><strong>Personas y equipos que utilizan herramientas de inteligencia artificial</strong> para diseñar, prototipar y desarrollar productos digitales, utilizando los recursos del Sistema de Diseño para orientar la generación de soluciones alineadas con los estándares del Estado uruguayo.</li>
                   </ul>  
 
-                <p>El nivel de uso del Sistema de Diseño puede variar según el rol. Algunas personas
-                utilizarán directamente los recursos de Figma o Github, mientras que otras
-                consultarán los criterios de accesibilidad o las recomendaciones de uso, y otras
-                necesitarán conocer el sistema para acompañar proyectos.</p>
+                <p>El nivel de uso del Sistema de Diseño puede variar según el rol y las herramientas utilizadas. Algunas personas utilizarán directamente los recursos de Figma o GitHub, otras emplearán los recursos disponibles para el diseño y desarrollo con inteligencia artificial, mientras que otras consultarán los criterios de accesibilidad y las recomendaciones de uso o necesitarán conocer el sistema para acompañar proyectos.</p>
 
-                <p>Si bien algunos perfiles harán un uso más técnico de este Sistema de Diseño,
-                cualquier persona interesada en mejorar la calidad de los productos digitales puede
-                consultarlo y utilizarlo como referencia.</p>
+                <p>Si bien algunos perfiles harán un uso más técnico de este Sistema de Diseño, cualquier persona interesada en mejorar la calidad de los productos digitales puede consultarlo y utilizarlo como referencia.</p>
 
                 <p>De esta manera, funciona como una herramienta compartida que ayuda a
                 establecer un lenguaje y criterios comunes entre las distintas personas y

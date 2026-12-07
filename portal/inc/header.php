@@ -79,10 +79,7 @@
 												<ul>
 													<li><a href="sist-doc-iconos.php">Íconos</a></li>
 													<li><a href="sist-doc-textos.php">Textos</a></li>
-													<!-- <li><a href="sist-doc-navegacion.php">Navegación</a></li> -->
 													<li><a href="sist-doc-mensajes-dialogos.php">Mensajes y diálogos</a></li>
-													<!-- <li><a href="sist-doc-formularios.php">Formularios</a></li> -->
-													<!-- <li><a href="sist-doc-tablas.php">Tablas</a></li> -->
 													<li><a href="sist-doc-acciones.php">Acciones</a></li>
 												</ul>
 											</div>
@@ -93,7 +90,7 @@
 												<ul>
 													<li><a href="sist-recursos-figma.php">Figma</a></li>
 													<li><a href="sist-recursos-github.php">Github</a></li>
-													<li><a href="sist-recursos-ia.php">Herramientas para desarrollo con IA</a></li>
+													<li><a href="sist-recursos-ia.php">Recursos para desarrollo con IA</a></li>
 												</ul>
 											</div>
 										</li>

@@ -50,6 +50,8 @@
 								</div>
 								
 								<p>Todos los elementos que componen el sistema de diseño fueron creados teniendo como punto de partida las buenas prácticas de diseño usable y accesible, documentado en las guías de creación de portales de Agesic, publicado hace más de una década. A partir de ese documento original, y sumando la experiencia recogida a lo largo de más de 15 años en experiencia de usuario, se definieron los principios rectores para la creación de este sistema.</p>
+
+                <p>Estos principios orientan el diseño y desarrollo de productos digitales del Estado, independientemente de las herramientas y tecnologías utilizadas, incluyendo su generación mediante inteligencia artificial.</p>
 								
 								<ul class="List-text">
                   <li><i><b>Mobile first</b></i><br> 

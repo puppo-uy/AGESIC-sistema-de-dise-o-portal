@@ -54,9 +54,7 @@ definir criterios de diseño e interacción, resolver problemas de accesibilidad
 decisiones sobre aspectos que, en muchas oportunidades, ya fueron discutidos en
 otros productos.</p>
 
-                <p>Cuando no existe una base común, los equipos trabajan desde cero y usan criterios
-                diferentes. Esto suele generar retrabajo, dificulta la consistencia entre productos y
-                hace más complejo su mantenimiento y evolución.</p>
+                <p>Cuando no existe una base común, los equipos trabajan desde cero y utilizan criterios diferentes. Esto genera retrabajo, dificulta la consistencia entre productos y hace más complejo su mantenimiento y evolución. Este desafío adquiere especial relevancia con el uso de herramientas de inteligencia artificial, cuya capacidad de generar interfaces y código a gran escala hace aún más necesario contar con estándares y criterios compartidos que orienten los resultados.</p>
                 <p>El Sistema de Diseño del Estado Uruguayo busca ser una respuesta a estos
                 desafíos. Brinda una base común para crear productos digitales de forma más
                 consistente, accesible, eficiente y escalable. Reúne estilos, componentes
@@ -66,7 +64,8 @@ otros productos.</p>
                 concentrar sus esfuerzos en comprender las necesidades de las personas
                 usuarias, resolver los problemas específicos de cada producto digital y generar una
                 óptima experiencia de usuario.</p>
-                <h3>Principales beneficios del uso de este sistema:</h3>
+
+              <h3>Principales beneficios del uso de este sistema:</h3>
 
                 <h4>Facilita la creación de productos digitales</h4>
                 <p>El sistema proporciona estilos y componentes que pueden reutilizarse en portales,
@@ -102,6 +101,8 @@ otros productos.</p>
                 otros. Compartir criterios y pautas reduce ambigüedades y permite tomar
                 decisiones de manera más coordinada.</p>
 
+                 <h4>Potencia el diseño y desarrollo con inteligencia artificial</h4>
+                <p>Proporciona estándares, componentes, patrones e instrucciones que pueden ser utilizados por herramientas de inteligencia artificial para generar prototipos, interfaces y código. Esto permite acelerar los procesos de creación de productos digitales, reducir el retrabajo y favorecer que las soluciones generadas incorporen desde el inicio criterios de accesibilidad, usabilidad y consistencia.</p>
               </div>
             </div>
           </div>
