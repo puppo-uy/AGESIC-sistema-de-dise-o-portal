@@ -118,7 +118,7 @@
                       <ul>
                         <li><a href="sist-recursos-figma.php">Figma</a></li>
                         <li><a href="sist-recursos-github.php">Github</a></li>
-                        <li><a href="sist-recursos-ia.php">Herramientas para desarrollo con IA</a></li>
+                        <li><a href="sist-recursos-ia.php">Recursos para diseño y desarrollo con IA</a></li>
                       </ul>
                     </li>
                     <li class="u-mt3">
@@ -126,8 +126,8 @@
                       <ul>
                         <li><a href="sist-mapa.php">Mapa del sitio</a></li>
                         <li><a href="sist-declaracion-accesibilidad.php">Declaración de accesibilidad</a></li>
-                        <li><a href="#">Términos de uso</a></li>
-                        <li><a href="#">Política de privacidad</a></li>
+                        <li><a href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/terminos-y-condiciones-de-uso">Términos de uso</a></li>
+                        <li><a href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/politica-de-privacidad">Política de privacidad</a></li>
                       </ul>
                     </li>
                   </ul>

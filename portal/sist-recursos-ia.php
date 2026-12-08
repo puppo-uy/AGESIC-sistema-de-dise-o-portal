@@ -1,5 +1,5 @@
 ﻿<?php
-  $title = 'Recursos para desarrollo con IA';
+  $title = 'Recursos para diseño y desarrollo con IA';
 ?>
 <?php include "inc/head.php"; ?>
 
@@ -12,7 +12,7 @@
       <ul>
         <li><a href="sist-que-es.php">Inicio</a></li>
         <li>Recursos</li>
-        <li>Recursos para desarrollo con IA</li>
+        <li>Recursos para diseño y desarrollo con IA</li>
       </ul>
     </div>
   </div>
@@ -39,7 +39,7 @@
               <div class="Page-document">
 
                 <span class="Page-subtitle">Recursos</span>
-                <h2 class="Page-title">Recurso para desarrollo con IA</h2>
+                <h2 class="Page-title">Recursos para diseño y desarrollo con IA</h2>
                 
                 <div class="Page-info">
                   <div class="Bar">

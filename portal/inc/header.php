@@ -90,7 +90,7 @@
 												<ul>
 													<li><a href="sist-recursos-figma.php">Figma</a></li>
 													<li><a href="sist-recursos-github.php">Github</a></li>
-													<li><a href="sist-recursos-ia.php">Recursos para desarrollo con IA</a></li>
+													<li><a href="sist-recursos-ia.php">Recursos para diseño y desarrollo con IA</a></li>
 												</ul>
 											</div>
 										</li>
