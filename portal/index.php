@@ -110,7 +110,7 @@
                                   <img src="./img/sdd/recursos-ia.png" alt="">
                               </div>
                               <div class="Flag-body">
-                                  <span class="Box-title">Recursos para desarrollo con IA</span>
+                                  <span class="Box-title">Recursos para diseño y desarrollo con IA</span>
                               </div>
                             </div>
                           </a>
